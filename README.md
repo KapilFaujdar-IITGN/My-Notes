@@ -1,4 +1,4 @@
-# flutter_app_note_taking
+## My Notes (Flutter app for note taking)
 
 A new Flutter project.
 
