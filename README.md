@@ -52,6 +52,8 @@ Minimal and clear interface for daily tasks.
 <p float="left">
   <img src="https://github.com/user-attachments/assets/d9c2cdee-4e1d-4793-8376-78bbf42f2158" width="150"/>
   <img src="https://github.com/user-attachments/assets/715d9384-2feb-4659-a86f-6e4b6574236f" width="150"/>
+  <img src="https://github.com/user-attachments/assets/70c4f686-ae32-4b00-9187-2309b3023b9f" width="150"/>
+
 </p>
 
 ---
