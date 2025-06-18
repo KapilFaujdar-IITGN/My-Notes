@@ -4,8 +4,8 @@ A beautiful and minimal note-taking app built with **Flutter** and **Firebase**.
 Supports rich text editing, cloud sync, and a smooth UI with `PageView` to toggle between **Notes** and **To-Dos**.
 
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f" width="100"/>
-  <img src="https://github.com/user-attachments/assets/bc81ad01-8357-4280-b116-b0a16a95c5c4" width="100"/>
+  <img src="https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f" width="150"/>
+  <img src="https://github.com/user-attachments/assets/bc81ad01-8357-4280-b116-b0a16a95c5c4" width="150"/>
 </p>
 
 ---
@@ -29,9 +29,9 @@ Supports rich text editing, cloud sync, and a smooth UI with `PageView` to toggl
 Shows your latest notes in real-time.
 
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/6175d4fd-24b2-4799-8712-1ba9f8e5a094" width="250"/>
-  <img src="https://github.com/user-attachments/assets/60890c03-7469-4531-b04e-162e7a69eab6" width="250"/>
-  <img src="https://github.com/user-attachments/assets/444a0834-e3f7-40d3-b4ec-810a6e5fe5f8" width="250"/>
+  <img src="https://github.com/user-attachments/assets/6175d4fd-24b2-4799-8712-1ba9f8e5a094" width="150"/>
+  <img src="https://github.com/user-attachments/assets/60890c03-7469-4531-b04e-162e7a69eab6" width="150"/>
+  <img src="https://github.com/user-attachments/assets/444a0834-e3f7-40d3-b4ec-810a6e5fe5f8" width="150"/>
 </p>
 
 ---
@@ -40,8 +40,8 @@ Shows your latest notes in real-time.
 Rich text support, auto-saving on every change. Slide to reveal pin and delete options.
 
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/5693dc3e-1457-42d4-bce1-8539613869bd" width="250"/>
-  <img src="https://github.com/user-attachments/assets/f00c4394-591e-43da-9fb5-1e36f2ae9e42" width="250"/>
+  <img src="https://github.com/user-attachments/assets/5693dc3e-1457-42d4-bce1-8539613869bd" width="150"/>
+  <img src="https://github.com/user-attachments/assets/f00c4394-591e-43da-9fb5-1e36f2ae9e42" width="150"/>
 </p>
 
 ---
@@ -50,8 +50,8 @@ Rich text support, auto-saving on every change. Slide to reveal pin and delete o
 Minimal and clear interface for daily tasks.
 
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/d9c2cdee-4e1d-4793-8376-78bbf42f2158" width="250"/>
-  <img src="https://github.com/user-attachments/assets/715d9384-2feb-4659-a86f-6e4b6574236f" width="250"/>
+  <img src="https://github.com/user-attachments/assets/d9c2cdee-4e1d-4793-8376-78bbf42f2158" width="150"/>
+  <img src="https://github.com/user-attachments/assets/715d9384-2feb-4659-a86f-6e4b6574236f" width="150"/>
 </p>
 
 ---
