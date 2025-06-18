@@ -56,7 +56,7 @@ Shows your latest notes in real-time.
 ---
 
 ### ✍️ Note Editor  
-Rich text support, auto-saving on every change. Slide to reveal pin and delete options.
+Rich text support, auto-saving on every change.
 
 <p float="left">
   <img src="https://github.com/user-attachments/assets/5693dc3e-1457-42d4-bce1-8539613869bd" width="150"/>
@@ -66,7 +66,7 @@ Rich text support, auto-saving on every change. Slide to reveal pin and delete o
 ---
 
 ### ✅ To-Do List  
-Minimal and clear interface for daily tasks.
+Minimal and clear interface for daily tasks. Slide to reveal pin and delete options.
 
 <p float="left">
   <img src="https://github.com/user-attachments/assets/d9c2cdee-4e1d-4793-8376-78bbf42f2158" width="150"/>
