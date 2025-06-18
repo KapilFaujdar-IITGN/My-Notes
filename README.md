@@ -1,16 +1,73 @@
 ## My Notes (Flutter app for note taking)
 
-A new Flutter project.
+# 📝 Flutter Notes App
+
+A beautiful and minimal note-taking app built with **Flutter** and **Firebase**.  
+Supports rich text editing, cloud sync, and a smooth UI with `PageView` to toggle between **Notes** and **To-Dos**.
+
+![App Screenshot - Home] ![1](https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f)  ![1d](https://github.com/user-attachments/assets/bc81ad01-8357-4280-b116-b0a16a95c5c4)
+
+---
+
+
+## 🚀 Features
+
+- 🔐 Firebase Authentication (Email/Password)
+- 🗃️ Firestore for real-time note storage
+- ✍️ Rich Text Editing with [Flutter Quill](https://pub.dev/packages/flutter_quill)
+- 🔄 Live auto-save of notes
+- ✅ To-do list with completion tracking
+- 📑 Pinned and favorite notes support
+- 📱 PageView navigation for a clean switch between screens
+- 🕓 Notes ordered by last updated timestamp
+
+---
+
+## 📸 Screenshots
+
+### ✨ Home Screen
+Shows your latest notes in real-time.  
+![Home Screen]![2d](https://github.com/user-attachments/assets/6175d4fd-24b2-4799-8712-1ba9f8e5a094)
+![2](https://github.com/user-attachments/assets/60890c03-7469-4531-b04e-162e7a69eab6) ![5](https://github.com/user-attachments/assets/444a0834-e3f7-40d3-b4ec-810a6e5fe5f8)
+
+---
+
+
+### ✍️ Note Editor
+Rich text support, auto-saving on every change.  Slide to see pin and delete.
+![Note Editor] ![4d](https://github.com/user-attachments/assets/5693dc3e-1457-42d4-bce1-8539613869bd)
+![4](https://github.com/user-attachments/assets/f00c4394-591e-43da-9fb5-1e36f2ae9e42)
+
+---
+
+### ✅ To-Do List
+Minimal and clear interface for daily tasks.  
+![To-Do Screen] ![3d](https://github.com/user-attachments/assets/d9c2cdee-4e1d-4793-8376-78bbf42f2158)
+![3](https://github.com/user-attachments/assets/715d9384-2feb-4659-a86f-6e4b6574236f)
+
+
+---
+
+### ☁️ Firebase Integration
+Real-time sync using Firestore, with clean schema structure.
+
+---
+
+## 🧠 Firebase Services Used
+
+- **Firebase Auth** → Sign in/up users securely  
+- **Firestore** → Save notes and todos under user-specific paths  
+- **Firebase Core** → Bootstrap Firebase in your Flutter app
+
+---
+
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
 A few resources to get you started if this is your first Flutter project:
 
 - [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
 - [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
+- 
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
