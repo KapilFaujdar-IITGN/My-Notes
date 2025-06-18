@@ -5,7 +5,7 @@
 A beautiful and minimal note-taking app built with **Flutter** and **Firebase**.  
 Supports rich text editing, cloud sync, and a smooth UI with `PageView` to toggle between **Notes** and **To-Dos**.
 
-![App Screenshot - Home] ![1](https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f)  ![1d](https://github.com/user-attachments/assets/bc81ad01-8357-4280-b116-b0a16a95c5c4)
+![App Screenshot - Home] <img src="https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f" width="300"/> <img src="[https://github.com/user-attachments/assets/63174702-dd93-4934-9798-964c7af13a4f](https://github.com/user-attachments/assets/bc81ad01-8357-4280-b116-b0a16a95c5c4)" width="300"/>
 
 ---
 
