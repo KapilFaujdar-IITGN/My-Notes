@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947170595826",
+    "project_id": "note-taking-app-by-kapilsf",
+    "storage_bucket": "note-taking-app-by-kapilsf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947170595826:android:39d4b2f9f0c6a66493116b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app_note_taking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0u3JA2zC3E46Uq2wBGq16LZWgnQNg_ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
